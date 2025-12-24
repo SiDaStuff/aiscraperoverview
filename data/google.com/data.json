@@ -1,0 +1,773 @@
+{
+    "company_name": "Google",
+    "website_url": "https://google.com",
+    "role_context": "",
+    "notes": "",
+    "scraped_at": "2025-12-21 21:21:12 UTC",
+    "pages": [
+        {
+            "url": "https://google.com",
+            "title": "Google",
+            "content": "GmailImagesSign in GmailImagesSign in GmailImagesSign in GmailImagesSign in GmailImagesSign in GmailImages Gmail Images Sign in Sign in Sign in Advanced search",
+            "type": "main",
+            "images": [
+                {
+                    "src": "https://google.com/images/branding/googlelogo/1x/googlelogo_white_background_color_272x92dp.png",
+                    "alt": "Google",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "url": "https://google.com/intl/en/about.html",
+            "title": "About Google: Our products, technology and company information - About Google",
+            "content": "Gemini 3 Flash: Bring any idea to life faster Our latest model with frontier intelligence built for speed can help you quickly learn, build and plan anything. Check it out Play silent looping video Pause silent looping video Explore our products and features across Search, Google Workspace and more Learn all about our leading AI models \u00e2\u0080\u0094 and discover their capabilities See how we\u00e2\u0080\u0099re tackling some of the most challenging problems in computer science Play silent looping video Pause silent looping video Year in Search 2025 See this year\u00e2\u0080\u0099s top-trending searches from around the world. Look back Google around the globe Learn about Google's work and impact around the world. Explore Get the latest news from Google in your inbox Sign up to receive top stories from the week \u00e2\u0080\u0094 from product announcements, to everyday tips. Subscribe",
+            "type": "about",
+            "images": [
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/75/98/d7a4a1254760b96d76382879c575/products-homepage-card.png=n-w543-h305-fcrop64=1,0000003dffffffc3-rw",
+                    "alt": "A man holds a blue phone to his ear while standing in a rocky landscape.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/c4/11/b1b6325d471b8213e63630f16eaf/about-google-homepage-technology.png=n-w543-h308-fcrop64=1,00000116fffffe5f-rw",
+                    "alt": "A graphic representing AI models sits against a black background. ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/34/4a/c86092bf4ee49037af1b1f7db46f/about-google-homepage-research.jpeg=n-w543-h407-fcrop64=1,00002016ffffdfea-rw",
+                    "alt": "Two people work on installing a quantum processor into a dilution refrigerator.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5b/b0/3a62c7b4486e943fceeeb3fe90df/g-about-gatg.png=n-w64-h65-fcrop64=1,000005f5ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "url": "https://www.google.com/intl/en/about/products?tab=wh",
+            "title": "Google's products and services  - About Google",
+            "content": "Helpful products, built with you in mind Jump to our products Product support Google Store Google Account Accessibility support Search in new ways Download the Google app Play silent looping video Pause silent looping video Circle to Search Circle, highlight or tap to search anything on your Android device. AI Mode Ask anything and get an AI-powered response. Then, keep exploring with follow-up questions and web links. How Search Works Get the details on how Search works \u00e2\u0080\u0094 from the approach we take, to the technology behind it. Lens Go beyond words: Search with your camera, an image or whatever\u00e2\u0080\u0099s on your screen. Chat with Gemini, your personal AI assistant Try it now Play silent looping video Pause silent looping video Gemini Live Have a conversation about anything around you or on your screen. Talk it out Play silent looping video Pause silent looping video Canvas Go from prompt to prototype: Create games, apps, infographics and more. See how it works Play silent looping video Pause silent looping video Image generation Turn your ideas into stunning images in seconds. Create Play silent looping video Pause silent looping video Video generation Transform your photos into short video clips. Take a look Get more done with Android and Pixel All things Android Check out a whole world of devices that work better together, plus AI features to help throughout your day. See what\u00e2\u0080\u0099s new Our Pixel portfolio See the latest Pixel lineup \u00e2\u0080\u0094 from phones and watches, to earbuds and tablets. Shop now Try new AI products and experiments Play silent looping video Pause silent looping video Flow Create cinematic clips, scenes and stories with our AI filmmaking tool. Check it out NotebookLM Your personalized AI research assistant, right at your fingertips. Get started Play silent looping video Pause silent looping video Google Labs Explore AI experiments from across the company. Visit Discover more ways to use AI in our products Play silent looping video Pause silent looping video Google Photos Create scroll-stoppers with AI editing tools like Reimagine and Magic Eraser. Google Workspace with Gemini Get your work done faster with Gemini, built right into Gmail, Docs, Sheets and more. Gemini on Chrome Get AI assistance right in your browser to complete tasks quickly and safely. Play silent looping video Pause silent looping video Google Maps Ask Maps for inspiration about things to do, and virtually explore places and routes before you go. Google products Filter by: Featured For all For business For developers Android Android Auto Android TV Cars with Google built-in Chrome Chromebook and ChromeOS Contacts Digital Wellbeing Files Finance Find Hub Fitbit Flights Gboard Gemini Gmail Google Arts & Culture Google Assistant Google Authenticator Google Calendar Google Cast Google Chat Google Classroom Google Docs Google Drive Google Earth Google Family Link Google Fi Wireless Google Fit Google Fonts Google Forms Google Home Google Keep Google Maps Google Meet Google Messages Google Nest Google News Google One Google Pay Google Photos Google Play Google Play Books Google Play Games Google Play Pass Google Play Protect Google Sheets Google Sites Google Slides Google Tasks Google Translate Google Trends Google TV Google TV Streamer Google Voice Google Wallet Google Workspace Lens NotebookLM Pixel Pixel Buds Pixel Tablet Pixel Watch Scholar Search Shopping Street View Travel Waze Wear OS by Google YouTube YouTube Kids YouTube Music YouTube TV Android Enterprise Blogger Business Profile Chrome Enterprise ChromeOS Demand Gen Google Ads Google AdMob Google AdSense Google Ad Manager Google Analytics Google Assistant Google Cloud Google Maps Platform Google Marketing Platform Google Search Console Google Workspace Local Services Ads Manufacturer Center Merchant Center Performance Max Pixel for Business Search Ads Shopping Ads Tag Manager YouTube Ads AI for Developers Android Cloud Computing Firebase Flutter Google AdMob Google Ads Google Analytics Google Cloud Google for Developers Google Identity Platform Google Maps Platform Google Pay Google Play Google Wallet Interactive Media Ads Search TensorFlow Web Products shown on this page are not available in all countries. Visit support.google.com for more information on specific product availability.",
+            "type": "about",
+            "images": [
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Chrome logo, a multicolored circle with a blue center that\u00e2\u0080\u0099s outlined in white.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/59/61/9b18722e4b54ae9842c6afb18215/search-g.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The letter \"G\" in green, red, yellow and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/8f/bf/73a00f25403181d79457bebdcf52/docs.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Docs logo, a blue document with three white lines on it.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a4/97/92c1ec494d129f3fb8d7caa91584/gemini-update.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gemini logo, a four-pointed star that blends from red at the top to blue on the right, with hints of orange, yellow and green.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/6f/a4/4b742edd49a7a60e00d6db9d308b/maps.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Maps logo, a multicolored pin with a gray circle in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/76/76/46f163464fbd9fb24b99aa1d1ce1/sheets.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Sheets logo, a green spreadsheet with a white grid inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/58/3f/ac28ee8b450e9e21be9d1626708a/youtube.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube logo, a red rectangle with a white play button inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/28/fe/f27a2e8f401b92129b9b27764746/play.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play logo, a multicolored triangle representing a play button.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a4/ac/18b54588403a817f010adddb535f/gmail.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gmail logo, a multicolored \"M\" that resembles an envelope.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f0/07/09fbf78f4a3da5e2362dc2351138/photos.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Photos logo, a multicolored pinwheel.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/05/8b/706d01a54572a527c226eba944ed/android.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android logo, a green robot\u00e2\u0080\u0099s head with eyes and antennae.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/2f/db/447abf5f4a1fb4b2dcee43c28fd3/hero-final.png=n-w2500-h838-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "Three Pixel phones in different colors \u00e2\u0080\u0094 gray-ish white, blue and lemongrass \u00e2\u0080\u0094 are shown side by side.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/b7/7f/fc16a25a48849ff6e5990bb12a8c/about-products-3up-support.png=n-w192-h241-fcrop64=1,07cd0000f833ffff-rw",
+                    "alt": "A hand holds Porcelain-colored Pixel Buds over a dark brown side table. Another hand points towards a phone screen.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/1b/48/e138034244dd88ba22137687b5c5/about-products-3up-shop-the-google-store.jpg=n-w192-h241-fcrop64=1,07cd0000f833ffff-rw",
+                    "alt": "A person wearing neon yellow clothing, Pixel Buds and a Pixel Watch stretches their arm behind their back.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f1/51/9534cdf346339d1ffb9891192201/support.png=n-w181-h321-fcrop64=1,0000200cffffdff4-rw",
+                    "alt": "Two people smile while looking at a tablet.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/00/04/49d098404b4981b0b884a8e9b583/accessibility-final.png=n-w181-h321-fcrop64=1,00002041ffffe009-rw",
+                    "alt": "A hand holds a Pixel phone with the camera app open, showing a kayaker on a lake. The zoom function is being used to \"Zoom in to 2x.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/b1/dc/e41685634864bbb1fffeb3e94f31/search-g.png=s64-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The letter \"G\" in green, red, yellow and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/86/43/7b22b4664b898f1e9a4c77bdade1/lens-still-update.png=n-w543-h305-fcrop64=1,00000000ffffff59-rw",
+                    "alt": "A phone camera highlights a handwritten equation. A Google Lens result appears on the right, providing steps to solve the problem using the quadratic formula.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a4/97/92c1ec494d129f3fb8d7caa91584/gemini-update.png=s64-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gemini logo, a four-pointed star that blends from red at the top to blue on the right, with hints of orange, yellow and green.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a1/5d/c2ed00da4ff9856bc23674e0dde2/android.png=n-w543-h305-fcrop64=1,00000000ffffff6e-rw",
+                    "alt": "An assortment of Android devices, including phones and a smartwatch. A tablet displays the Quick Share feature, showing a photo of a group of friends.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d6/a8/4f61512b4f5e86dba6d588bf77e7/pixel-portfolio-products-page-2025.png=n-w543-h305-fcrop64=1,00000041ffffffff-rw",
+                    "alt": "Uma cole\u00c3\u00a7\u00c3\u00a3o de dispositivos Pixel em um fundo cinza, com smartphones, um smartwatch e fones de ouvido.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/36/5d/b912e4fc430384acd542dd551ed9/labs.png=s64-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "Illustration of a half-filled beaker ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/3d/36/24ba043e4c1eb5e6ed47dac2a39f/nblm.png=n-w543-h965-fcrop64=1,00001400ffffebdd-rw",
+                    "alt": "A screen showing an \"Upload sources\" prompt for \u00e2\u0080\u009cLIT 300 Joyse,\u00e2\u0080\u009d \"Ulysses Notes\" and \"Ulysses by James Joyce.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/05/8b/706d01a54572a527c226eba944ed/android.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android logo, a green robot\u00e2\u0080\u0099s head with eyes and antennae.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/de/85/c499e32f4a2facb022cd6299d600/androidauto.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android Auto logo, a white arrow pointing upwards within a blue triangle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/1e/c5/138dbf5943a4be33c7544899fdf1/android-tv.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android TV logo, the words \"Android TV\" in black text.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Chrome logo, a multicolored circle with a blue center that\u00e2\u0080\u0099s outlined in white.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Chrome logo, a multicolored circle with a blue center that\u00e2\u0080\u0099s outlined in white.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ff/21/95f22bf94e35bea3ec097d3f4720/contacts.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Contacts logo, a blue silhouette of a person icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/34/d9/3bd356434fe1b7d990fdb5912c4c/digitalwellbeing.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Digital Wellbeing logo, a green circle sits on top of a green heart in a white circle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/19/8f/c5e887404cff894ccbee4ae579d6/files.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Files logo, a blue rectangle with green, yellow and red corners folded over like a page.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a5/d1/188840bd4a5fa710f5d2545ec8e6/finance.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Finance logo, a multicolored graph with upward-pointing lines.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/63/72/1295503f4878b51086a683a6a4f6/findmydevice.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Find My Device logo, a stylized compass with four wide points in blue, red, green, and yellow, forming a circle around a gray center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/9d/a3/c1ab33564948a2a44456e9759c15/fitbit.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Fitbit logo, a pattern of black dots within a turquoise circle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/7b/24/64ccdd9d4b12b3b6f81690f66959/flights.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Flights logo, an icon of an airplane in the middle of a blue-colored circle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/72/56f85a2b4a9ca44fcea8ba9ad2b3/gboard.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gboard logo, a multicolored keyboard icon with the Google \"G\" in the center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a4/97/92c1ec494d129f3fb8d7caa91584/gemini-update.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gemini logo, a four-pointed star that blends from red at the top to blue on the right, with hints of orange, yellow and green.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a4/ac/18b54588403a817f010adddb535f/gmail.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Gmail logo, a multicolored \"M\" that resembles an envelope.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/cd/bf/3b2c73db48c0831c33a4c0f51ef4/arts-culture.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Arts & Culture logo, a multicolored ampersand.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d0/55/496820a84083b5526e3be9f51198/assistant.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Assistant logo, a cluster of four colored circles.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/37/1b/27964e0346dcaaf19d20551cdc45/authenticator.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Authenticator logo, a six-pointed asterisk with different-colored arms and a blue triangle in the center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d3/d1/e8596a9246608f8fbd72597729c8/calendar.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Calendar logo, a multicolored calendar icon with \"31\" in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/4c/dd/cd9e9755410f92c0f77b38070959/googlecast.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Cast logo, a blue rectangle with three curved lines representing signal waves.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/20/6a/55d20ac9443aa8a880005fb26b00/chat.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Chat logo, a multicolored speech bubble icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/a8/90/117a98e54990abc49964768973f7/classroom.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Classroom logo, a green chalkboard with icons of people on it.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/8f/bf/73a00f25403181d79457bebdcf52/docs.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Docs logo, a blue document with three white lines on it.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ab/b8/2005061e4a84927cc1d59f7958dd/drive.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Drive logo, a green, yellow and blue triangle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/73/02/5a9bacb742c69d17bb3fb4797890/earth.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Earth logo, a sphere with blue and white waves.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/b6/2e/c77ecdd849339f41fb2f3069a724/familylink.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Family Link logo, a multicolored kite.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/16/2f/702d84fb45f7b334cb48dd803c97/fi.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Fi Wireless logo, a stylized \"F\" with horizontal bars in blue, green, yellow and red.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/39/44/2b5e908f444baaee43ce291204aa/googlefit.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Fit logo, a multicolored heart icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/89/27/86b898004d8498d99297ac781423/fonts.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Fonts logo, a stylized \"AB\" with the \"A\" represented by a red circle and a blue rectangle, and the \"B\" formed by overlapping blue and green circles.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/40/54/e236b3d941d6bef1665424812b60/forms.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Forms logo, a purple form icon with white lines and bullet points on it.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/c6/ef/7783e5ac4c19b7ab845377d4ee3a/home.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Home logo, a multicolored house icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/17/af/ac8eb66e4034a86f79437e0dc009/keep.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Keep logo, a white lightbulb icon on a yellow background.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/6f/a4/4b742edd49a7a60e00d6db9d308b/maps.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Maps logo, a multicolored pin with a gray circle in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ff/c3/a381cc374ffa801deb5c0492fa9b/meet.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Meet logo, a multicolored video camera icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/e9/63/6399dac24a848e339c0b661ee32c/messages.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Messages logo, a multi-layered blue speech bubble icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ec/ca/17131dff4c4fa87ba0491b991ae3/news.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google News logo, layers of multicolored pages stacked on top of each other, with the letter \"G\" on top. ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/c5/85/163c5a584b3fb79490149a2ed3cf/one.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google One logo, a multicolored number \"1.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/08/78/3a2b13a44d0c88352a4ddb51ae0a/pay.jpg=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Pay logo, the text \"G Pay.\" ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f0/07/09fbf78f4a3da5e2362dc2351138/photos.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Photos logo, a multicolored pinwheel.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/28/fe/f27a2e8f401b92129b9b27764746/play.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play logo, a multicolored triangle representing a play button.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f1/2a/9808c40543f58a1d7eb81ccbae6a/playbooks.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play Books logo, a blue triangle shaped like a play button with a light blue bookmark inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/b9/6a/34ef0b274cf08afdbcd8845791b3/playgames.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play Games logo, a green triangle shaped like a play button with a light green game controller inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/0e/8e/7e5a840d459abd2470a35d917bc9/playpass.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play Pass logo, a multicolored ticket stub icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/26/20/019c5b0a460d9bd5783f36ec9341/playprotect.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play Protect logo, a green shield icon with a white play button in the center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/76/76/46f163464fbd9fb24b99aa1d1ce1/sheets.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Sheets logo, a green spreadsheet with a white grid inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/62/a7/6db7f9064c83bf207270ee316fff/sites.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Sites logo, a white grid icon on a purple background representing a webpage.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/1f/82/f8673b7c495b911e1dd7d54e72f6/slides.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Slides logo, a yellow page icon with a white-outlined slide on it.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d7/b7/732d26464b5eae0e6f905b8613b3/tasks.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Tasks logo, a blue checkmark inside a circle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/98/9d/0deda77e493ba72a8a1d0c7b7ead/translate.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Translate logo, a blue square with the white Google \"G\"  beside a white square with a gray character.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f7/0e/87753e914c56be7a2e5b5c0aea27/trends.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Trends logo, a multicolored upward-pointing arrow.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/c1/09/85d6ebbe46c7b86133b742b37cce/tv.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google TV logo, a multicolored rectangle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/9f/7f/8b3cf3d6427ca312d0b3a262706f/voice.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Voice logo, a green telephone icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/19/ca/f9cf06e6481ba32fe3896a1ad988/wallet.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Wallet logo, a multicolored wallet.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d4/7b/25b18cd842a49cdcfb8c355daa1a/lens.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Lens logo, a multicolored outline of a camera.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/30/b9/a068ae9d4e08822cd4b1f0d6b64f/notebooklm.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The NotebookLM logo, three curved black lines ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/85/8d/cbb8047c41939c3212fbe237af6e/scholar.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Scholar logo, an icon of a person's head wearing a blue graduation cap.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/59/61/9b18722e4b54ae9842c6afb18215/search-g.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The letter \"G\" in green, red, yellow and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/bd/4e/d08cdce543ebb1a27770f6131948/shopping.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Shopping logo, a multicolored price tag icon with a white \"G\" in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ab/2f/47b4bb2a499c986f95c36ad7797a/streetview.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Street View logo, a green square with a white \"G\" and a diagonal white line, overlaid with a yellow person icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/02/02/eb55d72c46b5bf2db860614b2887/travel.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Travel logo, a multicolored suitcase icon with a white \"G\" on top.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/3f/a0/6c693124446298e082c9f24ceec5/waze.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Waze logo, a black and white speech bubble icon with a smiley face, on wheels.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d9/49/0824f1af4edbaa1eaaea60620379/wearos.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Wear OS by Google logo, a multicolored stylized \"W\" with rectangular and circular shapes.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/58/3f/ac28ee8b450e9e21be9d1626708a/youtube.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube logo, a red rectangle with a white play button inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d9/70/dedb49224671be7a5808da380c90/youtubekids.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube Kids logo, a red rectangle with a white play button icon inside, all outlined in black.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/0f/da/a0bda4234aa4920d5d436fd55ad6/youtubemusic.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube Music logo, a red circle with a white play button icon inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/09/9f/4e46d6064c60904cd1cba432d8eb/youtubetv.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube TV logo, a red rectangle resembling a TV with a white play button icon inside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/05/8b/706d01a54572a527c226eba944ed/android.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android logo, a green robot\u00e2\u0080\u0099s head with eyes and antennae.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/66/1b/c5e696a146b78cd88d8a60d55455/blogger.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Blogger logo, a stylized uppercase \"B\" in white text on an orange background. ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/49/06/e6b298d84423b883a499fc4aa0ce/business.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Business Profile logo, a blue storefront icon with a white \"G\" on the outside.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Chrome logo, a multicolored circle with a blue center that\u00e2\u0080\u0099s outlined in white.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/70/13/80b12e8440858a2adbb93163bbca/chrome.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Chrome logo, a multicolored circle with a blue center that\u00e2\u0080\u0099s outlined in white.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d2/2a/2f51b02f4b64afd591a0b52f43d2/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5e/4c/79f5fa244abfb4822b6d2ac03c58/admob.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google AdMob logo, an incomplete circle made of a red arc, a yellow arc, and a blue dot at the bottom.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/e9/4e/ac472d4546c5ba541a7fe3a3e4d3/adsense.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google AdSense logo, a yellow diagonal bar with a green circle on its lower end, next to a smaller blue diagonal bar.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/44/e8/668481f744ceaebd8098e6ad2376/admanager.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ad Manager logo, three horizontal bars in blue and yellow, with three green circles overlaid on the bars.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/83/aa/7d7f74e24e88b85490913bb76bd4/analytics.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Analytics logo, three bars in different shades of orange.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/d0/55/496820a84083b5526e3be9f51198/assistant.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Assistant logo, a cluster of four colored circles.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/e2/92/dc7ce0f54003baccf258292a042f/cloud.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Cloud logo, a multicolored cloud icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/6f/a4/4b742edd49a7a60e00d6db9d308b/maps.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Maps logo, a multicolored pin with a gray circle in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/7e/d1/e6ce43c743859576388f499b8411/marketing-platform.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Marketing Platform logo, a multicolored circle with four different-colored quadrants.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/b3/b8/a56e48e144748e0c666ec741fcdf/search-console-logo.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Search Console logo, a multicolored bar chart with a magnifying glass on top",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/61/b6/99b74c9b4172aebff53aea5939a9/manufaturercenter.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Manufacturer Center logo, a green square with a hanging tab at the top and a white icon in the center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/89/14/0b1aa0f0409a9c15ed3f9e157042/merchantcenter.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Merchant Center logo, a blue square with a hanging tab at the top and a white price tag icon in the center.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/71/b0/9bbf70e749e08196f2b01bcbf4d8/ytads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The YouTube Ads logo, a red rectangle with a white play button icon inside followed by the text \"Advertising.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ea/6f/1926bc4c42f1bfcdbf21f30527d6/developer.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "Two stylized \"greater than\" symbols, one in red and blue, the other in green and yellow.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/05/8b/706d01a54572a527c226eba944ed/android.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Android logo, a green robot\u00e2\u0080\u0099s head with eyes and antennae.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/e2/92/dc7ce0f54003baccf258292a042f/cloud.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Cloud logo, a multicolored cloud icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/82/5a/1b5e73594d1d8d0dbb7b46027cde/firebase.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Firebase logo, an orange flame icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/6c/3f/936fe80647a3b1ca86f9591d58d5/flutter.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Flutter logo, a stylized, light blue \"F\" with a darker blue base.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5e/4c/79f5fa244abfb4822b6d2ac03c58/admob.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google AdMob logo, an incomplete circle made of a red arc, a yellow arc, and a blue dot at the bottom.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/22/d7/bdb4eb3344bab6ca3c6d9ac26fe8/ads.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Ads logo, a multicolored and stylized letter \"A.\"",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/83/aa/7d7f74e24e88b85490913bb76bd4/analytics.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Analytics logo, three bars in different shades of orange.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/e2/92/dc7ce0f54003baccf258292a042f/cloud.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Cloud logo, a multicolored cloud icon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/ea/6f/1926bc4c42f1bfcdbf21f30527d6/developer.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "Two stylized \"greater than\" symbols, one in red and blue, the other in green and yellow.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/f7/b8/7203fe67436b9e16484757611dff/identityplatform.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Identity Platform logo, a blue shield containing a white-outlined icon of a person.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/6f/a4/4b742edd49a7a60e00d6db9d308b/maps.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Maps logo, a multicolored pin with a gray circle in the middle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/08/78/3a2b13a44d0c88352a4ddb51ae0a/pay.jpg=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Pay logo, the text \"G Pay.\" ",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/28/fe/f27a2e8f401b92129b9b27764746/play.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Play logo, a multicolored triangle representing a play button.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/19/ca/f9cf06e6481ba32fe3896a1ad988/wallet.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google Wallet logo, a multicolored wallet.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/78/da/6e77b1914e54a97e69cacd25c71d/searchcentrallogo.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Search Central logo, a white cartoon robot face with spiky hair, blue eyes and a smile, inside a blue circle.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/23/46/bb40bdc746b18cca036019ee4a40/tensorflow.png=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The TensorFlow logo, an orange stylized \"TF\" with the letters interlocking to form a hexagon.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/5f/94/8c03b483477badfba38d270f5e75/g-g.webp=s48-fcrop64=1,00000000ffffffff-rw",
+                    "alt": "The Google logo, a capital \u00e2\u0080\u009cG\u00e2\u0080\u009d in red, yellow, green and blue.",
+                    "title": ""
+                },
+                {
+                    "src": "https://www.gstatic.com/marketing-cms/assets/images/89/d9/d1a4b0f54ccd98ed4e8a4ed0626d/info-24px.png=n-w32-h33-fcrop64=1,00000a3effffffff-rw",
+                    "alt": "information icon",
+                    "title": ""
+                }
+            ]
+        }
+    ]
+}
